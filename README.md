@@ -1,4 +1,4 @@
-# Recruitment Decision Support System (DSS) 🤖📊
+# Recruitment Decision Support System (DSS) 
 
 ## Project Overview
 This project develops a Machine Learning–based Decision Support System (DSS) to automate and improve candidate shortlisting in recruitment.
